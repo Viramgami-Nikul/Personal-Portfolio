@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Nikul Viramgami</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Space Grotesk', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        black: '#030303',
+                        card: '#0c0c0c',
+                        accent: '#a855f7',
+                        accent2: '#06b6d4',
+                        border: '#1f1f1f',
+                    },
+                    animation: {
+                        'gradient-x': 'gradient-x 15s ease infinite',
+                    },
+                    keyframes: {
+                        'gradient-x': {
+                            '0%, 100%': { 'background-position': 'left center' },
+                            '50%': { 'background-position': 'right center' },
+                        },
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            /* Handled by Tailwind */
+        }
+
+        .bento-card {
+            background-color: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+            padding: 2rem;
+            /* box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); */
+        }
+
+        .dark .bento-card {
+            background-color: #0c0c0c;
+            border-color: #1f1f1f;
+            box-shadow: none;
+        }
+
+        .ambient-light {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle at center, rgba(168, 85, 247, 0.05), transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body
+    class="antialiased relative min-h-screen p-6 md:p-12 pt-24 bg-slate-50 dark:bg-[#030303] text-slate-800 dark:text-white transition-colors duration-300">
+    <div class="ambient-light"></div>
+
+    <!-- Modern Fixed Top Navbar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/80 dark:bg-black/80 backdrop-blur-xl border-b border-slate-200 dark:border-white/5">
+        <div class="container mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+
+            <!-- Left Side: Logo -->
+            <a href="../index.html" class="text-2xl font-bold tracking-tighter flex items-center gap-2 group">
+                <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 transition-all duration-300 group-hover:scale-105">
+                    NIKUL
+                </span>
+            </a>
+
+            <!-- Right Side: Links & Actions -->
+            <div class="flex items-center gap-8">
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../index.html"
+                        class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
+                        Home
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+                    </a>
+                    <a href="about.html" class="text-sm font-medium text-slate-900 dark:text-white relative group">
+                        About
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform origin-left"></span>
+                    </a>
+                    <a href="skills.html"
+                        class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
+                        Skills
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+                    </a>
+                    <a href="projects.html"
+                        class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
+                        Work
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+                    </a>
+                    <a href="contact.html"
+                        class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
+                        Contact
+                        <span
+                            class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
+                    </a>
+                </div>
+
+                <div class="h-6 w-px bg-slate-200 dark:bg-white/10 hidden md:block"></div>
+
+                <!-- Theme Toggle -->
+                <button id="theme-toggle"
+                    class="w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-zinc-400 hover:bg-blue-100 dark:hover:bg-white/10 hover:text-blue-600 dark:hover:text-white transition-all">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- Mobile Menu Button (Visible on mobile) -->
+                <button
+                    class="md:hidden w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10 max-w-5xl mx-auto grid md:grid-cols-2 gap-8 mt-8">
+
+        <!-- Bio Column -->
+        <div class="space-y-8">
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tighter mb-4">Driven by <span
+                    class="text-accent">Logic</span>.<br>Inspired by
+                <span class="text-accent2">Innovation</span>.
+            </h1>
+
+            <div class="bento-card">
+                <p class="text-lg text-slate-600 dark:text-zinc-300 leading-relaxed mb-6">
+                    I am a motivated **MSc IT student** based in Surendranagar, Gujarat. My journey is defined by a
+                    relentless curiosity for how things work under the hood.
+                </p>
+                <p class="text-lg text-slate-600 dark:text-zinc-300 leading-relaxed mb-6">
+                    Specializing in **Java Development**, I build robust backends with Spring Boot and craft seamless
+                    mobile experiences with Flutter.
+                </p>
+                <p class="text-lg text-slate-600 dark:text-zinc-300 leading-relaxed">
+                    Currently seeking opportunities to apply my Object-Oriented Programming skills in a challenging
+                    professional environment.
+                </p>
+            </div>
+
+            <div class="bento-card">
+                <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-code text-accent"></i>
+                    Technical Arsenal</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Java</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Spring
+                        Boot</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Hibernate</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">MySQL</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Flutter</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Dart</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Laravel</span>
+                    <span
+                        class="px-3 py-1 rounded bg-slate-100 border border-slate-200 dark:bg-white/5 dark:border-white/10 text-sm text-slate-700 dark:text-zinc-300">Git/GitHub</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Timeline Column -->
+        <div class="space-y-8">
+            <div class="bento-card bg-slate-100 dark:bg-black/50 border-dashed">
+                <h3 class="text-2xl font-bold mb-8">Education Timeline</h3>
+
+                <div class="relative border-l border-zinc-800 ml-3 space-y-12">
+                    <!-- MSc -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-accent"></div>
+                        <h4 class="text-xl font-bold text-gray-800 dark:text-white">M.sc (CA&IT)</h4>
+                        <p class="text-slate-500 dark:text-zinc-500 font-mono text-sm mb-2">2022 – 2025</p>
+                        <p class="text-slate-600 dark:text-zinc-300">SMT. Champaben Karshandas Patel College, Kadi</p>
+                        <div class="mt-2 inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-xs font-bold">
+                            CGPA: 8.6</div>
+                    </div>
+
+                    <!-- BSc -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-zinc-600"></div>
+                        <h4 class="text-xl font-bold text-gray-800 dark:text-white">B.sc (CA&IT)</h4>
+                        <p class="text-slate-500 dark:text-zinc-500 font-mono text-sm mb-2">Provisional Degree</p>
+                        <p class="text-slate-600 dark:text-zinc-300">Hemchandracharya North Gujrat University</p>
+                    </div>
+
+                    <!-- HSC -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-zinc-600"></div>
+                        <h4 class="text-xl font-bold text-gray-800 dark:text-white">HSC (Commerce)</h4>
+                        <p class="text-slate-500 dark:text-zinc-500 font-mono text-sm mb-2">2020 - 2022</p>
+                        <p class="text-slate-600 dark:text-zinc-300">Shree Vivekanand Vidhyalaya</p>
+                        <div class="mt-2 text-zinc-500 text-xs">88.86%</div>
+                    </div>
+                    <!-- SSC -->
+                    <div class="relative pl-8">
+                        <div class="absolute -left-[5px] top-2 w-2.5 h-2.5 rounded-full bg-zinc-600"></div>
+                        <h4 class="text-xl font-bold text-gray-800 dark:text-white">SSC (10th)</h4>
+                        <p class="text-slate-500 dark:text-zinc-500 font-mono text-sm mb-2">2019 - 2020</p>
+                        <p class="text-slate-600 dark:text-zinc-300">Vidhyadarshan School</p>
+                        <div class="mt-2 text-zinc-500 text-xs">82.67%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
