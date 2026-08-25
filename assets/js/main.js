@@ -76,8 +76,24 @@ if (themeToggleBtn) {
     });
 }
 
+// Mobile Menu Toggle
+const mobileMenuBtn = document.querySelector('.mobile-menu-toggle');
+const mobileMenu = document.querySelector('.mobile-menu');
+const mobileMenuIcon = mobileMenuBtn?.querySelector('i');
+
+if (mobileMenuBtn && mobileMenu) {
+    mobileMenuBtn.addEventListener('click', () => {
+        const isOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+        mobileMenu.classList.toggle('hidden', isOpen);
+        mobileMenuIcon?.classList.toggle('fa-bars', isOpen);
+        mobileMenuIcon?.classList.toggle('fa-xmark', !isOpen);
+    });
+}
+
 // Active Link Highlight
-const navLinks = document.querySelectorAll('nav a');
+const navLinks = document.querySelectorAll('nav [data-nav-link]');
 const currentPath = window.location.pathname;
 
 navLinks.forEach(link => {

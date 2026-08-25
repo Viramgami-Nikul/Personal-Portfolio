@@ -287,30 +287,30 @@
 
                 <!-- Desktop Links -->
                 <div class="hidden md:flex items-center gap-8">
-                    <a href="index.html" class="text-sm font-medium text-slate-900 dark:text-white relative group">
+                    <a href="index.html" data-nav-link class="text-sm font-medium text-slate-900 dark:text-white relative group">
                         Home
                         <span
                             class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-100 transition-transform origin-left"></span>
                     </a>
-                    <a href="pages/about.html"
+                    <a href="pages/about.html" data-nav-link
                         class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
                         About
                         <span
                             class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                     </a>
-                    <a href="pages/skills.html"
+                    <a href="pages/skills.html" data-nav-link
                         class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
                         Skills
                         <span
                             class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                     </a>
-                    <a href="pages/projects.html"
+                    <a href="pages/projects.html" data-nav-link
                         class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
                         Work
                         <span
                             class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
                     </a>
-                    <a href="pages/contact.html"
+                    <a href="pages/contact.html" data-nav-link
                         class="text-sm font-medium text-slate-500 dark:text-zinc-400 hover:text-blue-600 dark:hover:text-white transition-colors relative group">
                         Contact
                         <span
@@ -327,10 +327,20 @@
                 </button>
 
                 <!-- Mobile Menu Button (Visible on mobile) -->
-                <button
-                    class="md:hidden w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white">
+                <button type="button" aria-controls="mobile-menu" aria-expanded="false"
+                    class="mobile-menu-toggle md:hidden w-10 h-10 rounded-full bg-slate-100 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white">
                     <i class="fas fa-bars"></i>
                 </button>
+            </div>
+        </div>
+        <div id="mobile-menu"
+            class="mobile-menu hidden md:hidden border-t border-slate-200 dark:border-white/5 bg-white/95 dark:bg-black/95 backdrop-blur-xl">
+            <div class="container mx-auto px-6 py-4 grid gap-2">
+                <a href="index.html" class="block rounded-lg px-4 py-3 text-sm font-semibold text-blue-600 dark:text-white bg-blue-50 dark:bg-white/10">Home</a>
+                <a href="pages/about.html" class="block rounded-lg px-4 py-3 text-sm font-medium text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/10">About</a>
+                <a href="pages/skills.html" class="block rounded-lg px-4 py-3 text-sm font-medium text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/10">Skills</a>
+                <a href="pages/projects.html" class="block rounded-lg px-4 py-3 text-sm font-medium text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/10">Work</a>
+                <a href="pages/contact.html" class="block rounded-lg px-4 py-3 text-sm font-medium text-slate-600 dark:text-zinc-300 hover:bg-slate-100 dark:hover:bg-white/10">Contact</a>
             </div>
         </div>
     </nav>
